@@ -11,7 +11,7 @@ dependencies = [
     "tzlocal==5.4.5",
     "pytz==2026.5",
     "icalendar==7.3.0",
-    "recurring-ical-events==3.8.2",
+    "recurring-ical-events==3.10.3",
     "requests==2.34.2",
     "requests-file==3.0.1",
     "jsonargparse==4.52.0",
